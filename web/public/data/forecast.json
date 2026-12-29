@@ -1,61 +1,61 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:49:16+00:00",
+  "generated_at": "2026-12-29T07:21:06+00:00",
   "city": {
     "slug": "islamabad",
     "name": "Islamabad, Pakistan",
     "latitude": 33.6844,
     "longitude": 73.0479
   },
-  "feature_source": "Hopsworks feature store (1,552 rows, current to 2026-12-27)",
-  "observed_days": 1552,
+  "feature_source": "Hopsworks feature store (1,553 rows, current to 2026-12-28)",
+  "observed_days": 1553,
   "latest": {
-    "date": "2026-12-27",
-    "aqi": 136.5,
-    "aqi_max": 154.0,
-    "aqi_min": 119.0,
-    "category": "Unhealthy for Sensitive Groups",
-    "color": "#FF7E00",
-    "advice": "People with heart or lung disease, older adults and children should limit prolonged outdoor exertion.",
+    "date": "2026-12-28",
+    "aqi": 162.0,
+    "aqi_max": 162.0,
+    "aqi_min": 162.0,
+    "category": "Unhealthy",
+    "color": "#FF0000",
+    "advice": "Everyone may begin to experience health effects. Limit prolonged outdoor exertion.",
     "conditions": [
       {
         "label": "PM2.5",
-        "value": 85.8,
+        "value": 59.6,
         "unit": "ug/m3"
       },
       {
         "label": "PM10",
-        "value": 91.75,
+        "value": 64.3,
         "unit": "ug/m3"
       },
       {
         "label": "Ozone",
-        "value": 43.5,
+        "value": 74.0,
         "unit": "ug/m3"
       },
       {
         "label": "Nitrogen dioxide",
-        "value": 32.7,
+        "value": 28.0,
         "unit": "ug/m3"
       },
       {
         "label": "Temperature",
-        "value": 8.1,
+        "value": 10.4,
         "unit": "C"
       },
       {
         "label": "Humidity",
-        "value": 87.0,
+        "value": 75.0,
         "unit": "%"
       },
       {
         "label": "Wind speed",
-        "value": 6.2,
+        "value": 3.5,
         "unit": "km/h"
       },
       {
         "label": "Rainfall",
-        "value": 0.3,
+        "value": 0.0,
         "unit": "mm"
       }
     ]
@@ -64,46 +64,31 @@
   "forecast": [
     {
       "horizon": 1,
-      "date": "2026-12-28",
-      "aqi": 181.5,
-      "category": "Unhealthy",
-      "color": "#FF0000",
+      "date": "2026-12-29",
+      "aqi": 140.1,
+      "category": "Unhealthy for Sensitive Groups",
+      "color": "#FF7E00",
       "model_type": "ridge"
     },
     {
       "horizon": 2,
-      "date": "2026-12-29",
-      "aqi": 157.1,
-      "category": "Unhealthy",
-      "color": "#FF0000",
+      "date": "2026-12-30",
+      "aqi": 137.3,
+      "category": "Unhealthy for Sensitive Groups",
+      "color": "#FF7E00",
       "model_type": "ridge"
     },
     {
       "horizon": 3,
-      "date": "2026-12-30",
-      "aqi": 143.7,
+      "date": "2026-12-31",
+      "aqi": 143.9,
       "category": "Unhealthy for Sensitive Groups",
       "color": "#FF7E00",
       "model_type": "random_forest"
     }
   ],
-  "alert": {
-    "level": "warning",
-    "days": [
-      "Mon 28 Dec",
-      "Tue 29 Dec"
-    ],
-    "worst_day": "Mon 28 Dec",
-    "worst_aqi": 181.52428655600562,
-    "category": "Unhealthy",
-    "color": "#FF0000",
-    "advice": "Everyone may begin to experience health effects. Limit prolonged outdoor exertion."
-  },
+  "alert": null,
   "history": [
-    {
-      "date": "2026-09-26",
-      "aqi": 118.67
-    },
     {
       "date": "2026-09-27",
       "aqi": 119.5
@@ -279,6 +264,10 @@
     {
       "date": "2026-12-27",
       "aqi": 136.5
+    },
+    {
+      "date": "2026-12-28",
+      "aqi": 162.0
     }
   ],
   "drivers": [
@@ -290,50 +279,50 @@
         {
           "feature": "pm2_5_mean",
           "label": "PM2.5",
-          "value": 85.8,
-          "contribution": 73.0
+          "value": 59.6,
+          "contribution": 32.51
         },
         {
           "feature": "pressure_mean",
           "label": "Air pressure",
-          "value": 957.2,
-          "contribution": -4.14
-        },
-        {
-          "feature": "aqi_roll7_mean",
-          "label": "7-day average AQI",
-          "value": 140.93,
-          "contribution": 2.99
-        },
-        {
-          "feature": "aqi_lag1",
-          "label": "AQI yesterday",
-          "value": 162.0,
-          "contribution": -2.63
-        },
-        {
-          "feature": "temp_mean",
-          "label": "Temperature",
-          "value": 8.1,
-          "contribution": 2.56
+          "value": 961.3,
+          "contribution": -6.07
         },
         {
           "feature": "aqi_mean",
           "label": "Today's average AQI",
-          "value": 136.5,
-          "contribution": -2.49
+          "value": 162.0,
+          "contribution": -5.38
         },
         {
-          "feature": "humidity_mean",
-          "label": "Humidity",
-          "value": 87.0,
-          "contribution": -2.45
+          "feature": "aqi_min",
+          "label": "Today's lowest AQI",
+          "value": 162.0,
+          "contribution": -3.9
         },
         {
-          "feature": "o3_mean",
-          "label": "Ozone",
-          "value": 43.5,
-          "contribution": -2.29
+          "feature": "aqi_max",
+          "label": "Today's peak AQI",
+          "value": 162.0,
+          "contribution": 3.06
+        },
+        {
+          "feature": "aqi_lag2",
+          "label": "AQI 2 days ago",
+          "value": 162.0,
+          "contribution": 3.03
+        },
+        {
+          "feature": "aqi_roll7_mean",
+          "label": "7-day average AQI",
+          "value": 140.79,
+          "contribution": 2.91
+        },
+        {
+          "feature": "temp_mean",
+          "label": "Temperature",
+          "value": 10.4,
+          "contribution": 2.2
         }
       ]
     },
@@ -345,50 +334,50 @@
         {
           "feature": "pm2_5_mean",
           "label": "PM2.5",
-          "value": 85.8,
-          "contribution": 39.48
+          "value": 59.6,
+          "contribution": 17.59
         },
         {
           "feature": "temp_mean",
           "label": "Temperature",
-          "value": 8.1,
-          "contribution": 9.48
-        },
-        {
-          "feature": "o3_mean",
-          "label": "Ozone",
-          "value": 43.5,
-          "contribution": -7.5
+          "value": 10.4,
+          "contribution": 8.18
         },
         {
           "feature": "aqi_roll7_mean",
           "label": "7-day average AQI",
-          "value": 140.93,
-          "contribution": 6.7
+          "value": 140.79,
+          "contribution": 6.52
         },
         {
           "feature": "pressure_mean",
           "label": "Air pressure",
-          "value": 957.2,
-          "contribution": -3.94
-        },
-        {
-          "feature": "aqi_lag1",
-          "label": "AQI yesterday",
-          "value": 162.0,
-          "contribution": 3.36
-        },
-        {
-          "feature": "humidity_mean",
-          "label": "Humidity",
-          "value": 87.0,
-          "contribution": -2.77
+          "value": 961.3,
+          "contribution": -5.78
         },
         {
           "feature": "aqi_mean",
           "label": "Today's average AQI",
-          "value": 136.5,
-          "contribution": -2.43
+          "value": 162.0,
+          "contribution": -5.26
+        },
+        {
+          "feature": "aqi_lag2",
+          "label": "AQI 2 days ago",
+          "value": 162.0,
+          "contribution": 2.83
+        },
+        {
+          "feature": "aqi_lag7",
+          "label": "AQI a week ago",
+          "value": 163.0,
+          "contribution": 2.81
+        },
+        {
+          "feature": "o3_mean",
+          "label": "Ozone",
+          "value": 74.0,
+          "contribution": -2.53
         }
       ]
     },
@@ -400,50 +389,50 @@
         {
           "feature": "aqi_roll7_mean",
           "label": "7-day average AQI",
-          "value": 140.93,
-          "contribution": 8.47
+          "value": 140.79,
+          "contribution": 7.56
         },
         {
           "feature": "pm2_5_mean",
           "label": "PM2.5",
-          "value": 85.8,
-          "contribution": 7.44
-        },
-        {
-          "feature": "temp_mean",
-          "label": "Temperature",
-          "value": 8.1,
-          "contribution": 6.34
+          "value": 59.6,
+          "contribution": 7.31
         },
         {
           "feature": "aqi_mean",
           "label": "Today's average AQI",
-          "value": 136.5,
-          "contribution": 5.16
+          "value": 162.0,
+          "contribution": 6.67
+        },
+        {
+          "feature": "temp_mean",
+          "label": "Temperature",
+          "value": 10.4,
+          "contribution": 4.92
         },
         {
           "feature": "aqi_roll3_mean",
           "label": "3-day average AQI",
-          "value": 146.83,
-          "contribution": 4.11
+          "value": 153.5,
+          "contribution": 4.18
         },
         {
           "feature": "no2_mean",
           "label": "Nitrogen dioxide",
-          "value": 32.7,
-          "contribution": -1.81
+          "value": 28.0,
+          "contribution": -2.91
         },
         {
-          "feature": "so2_mean",
-          "label": "Sulphur dioxide",
-          "value": 16.7,
-          "contribution": 1.53
+          "feature": "aqi_min",
+          "label": "Today's lowest AQI",
+          "value": 162.0,
+          "contribution": 2.22
         },
         {
-          "feature": "precipitation_sum",
-          "label": "Rainfall",
-          "value": 0.3,
-          "contribution": -1.44
+          "feature": "month",
+          "label": "Month",
+          "value": 12.0,
+          "contribution": 1.3
         }
       ]
     }
